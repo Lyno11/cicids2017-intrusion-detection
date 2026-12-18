@@ -1,7 +1,7 @@
 # Network Intrusion Detection on CIC-IDS2017
 
-**CS675 Intro to Data Science, Pace University (Seidenberg School of CSIS)**
-ELY (Lyno Takudzwa Chihwehwete) & Claude
+**Intro to Data Science Project**
+(Lyno Takudzwa Chihwehwete)
 
 Can flow-level network statistics (no packet payloads, no IP addresses) tell malicious traffic from
 benign traffic, and identify which kind of attack it is? This project compares **supervised** and
@@ -58,3 +58,5 @@ streamlit run streamlit_app.py
 I. Sharafaldin, A. H. Lashkari and A. A. Ghorbani, "Toward Generating a New Intrusion Detection
 Dataset and Intrusion Traffic Characterization", *4th International Conference on Information
 Systems Security and Privacy (ICISSP)*, 2018.
+
+##AI Disclosure: Code Assited by ClaudeAI

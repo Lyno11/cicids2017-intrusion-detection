@@ -1,5 +1,5 @@
 """
-CIC-IDS2017 Intrusion Detection Dashboard (CS675 final project)
+CIC-IDS2017 Intrusion Detection Dashboard (final project)
 
 Run locally (from the project root, after src/03_models.py):
     streamlit run streamlit_app.py
