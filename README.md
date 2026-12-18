@@ -8,7 +8,7 @@ benign traffic, and identify which kind of attack it is? This project compares *
 **unsupervised** machine learning on 2.5 million labelled network flows from the CIC-IDS2017
 benchmark, and ships an interactive **Streamlit dashboard**.
 
-🔗 **Live dashboard:** _add your Streamlit Community Cloud link here_
+🔗 **Live dashboard:** (_https://cicids2017-intrusion-detection.streamlit.app/_)
 
 ## Results (held-out test set: 749,394 flows, real 83% benign mix)
 
