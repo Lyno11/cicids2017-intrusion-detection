@@ -1,0 +1,86 @@
+{
+  "family_counts": {
+    "Benign": 2072254,
+    "DoS": 193730,
+    "DDoS": 128014,
+    "PortScan": 90694,
+    "BruteForce": 9150,
+    "WebAttack": 2143,
+    "Bot": 1948,
+    "Rare": 47
+  },
+  "attack_share_by_session": {
+    "Monday-WorkingHours": 0.0,
+    "Tuesday-WorkingHours": 0.0225,
+    "Wednesday-workingHours": 0.3303,
+    "Thursday-WorkingHours-Morning-WebAttacks": 0.0139,
+    "Thursday-WorkingHours-Afternoon-Infilteration": 0.0001,
+    "Friday-WorkingHours-Morning": 0.0108,
+    "Friday-WorkingHours-Afternoon-PortScan": 0.4273,
+    "Friday-WorkingHours-Afternoon-DDos": 0.5738
+  },
+  "top_corr_with_attack": {
+    "Bwd Packet Length Std": 0.611,
+    "Bwd Packet Length Max": 0.596,
+    "Bwd Packet Length Mean": 0.594,
+    "Avg Bwd Segment Size": 0.594,
+    "Packet Length Std": 0.573,
+    "Max Packet Length": 0.555,
+    "Packet Length Variance": 0.536,
+    "Average Packet Size": 0.521,
+    "Packet Length Mean": 0.52,
+    "Fwd IAT Std": 0.505,
+    "Idle Max": 0.475,
+    "Flow IAT Max": 0.471,
+    "Fwd IAT Max": 0.47,
+    "Idle Mean": 0.47,
+    "Idle Min": 0.458
+  },
+  "feature_pairs_abs_r_gt_0.95": 39,
+  "key_feature_medians": {
+    "Flow Duration": {
+      "Benign": 43194.5,
+      "Bot": 71035.5,
+      "BruteForce": 9114177.0,
+      "DDoS": 1886254.5,
+      "DoS": 85919340.0,
+      "PortScan": 50.0,
+      "Rare": 101039256.0,
+      "WebAttack": 5487328.0
+    },
+    "Packet Length Mean": {
+      "Benign": 61.4,
+      "Bot": 6.0,
+      "BruteForce": 11.8,
+      "DDoS": 833.5,
+      "DoS": 850.8,
+      "PortScan": 2.4,
+      "Rare": 184.4,
+      "WebAttack": 0.0
+    },
+    "Init_Win_bytes_forward": {
+      "Benign": 123.0,
+      "Bot": 8192.0,
+      "BruteForce": 29200.0,
+      "DDoS": 256.0,
+      "DoS": 251.0,
+      "PortScan": 29200.0,
+      "Rare": 255.0,
+      "WebAttack": 29200.0
+    },
+    "Flow Packets/s": {
+      "Benign": 84.9,
+      "Bot": 101.0,
+      "BruteForce": 4.1,
+      "DDoS": 2.5,
+      "DoS": 0.2,
+      "PortScan": 40000.0,
+      "Rare": 8.7,
+      "WebAttack": 0.7
+    }
+  },
+  "pca_2d_explained_variance": [
+    0.4749999940395355,
+    0.11599999666213989
+  ]
+}

@@ -1,0 +1,16 @@
+# raw + processed data (1-2 GB) - download CIC-IDS2017 yourself, see README
+data/
+*.zip
+*.csv.gz
+
+# keep models/, reports/ and figures/ - the dashboard needs them
+
+# Python / IDE
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+files/
+main.py
